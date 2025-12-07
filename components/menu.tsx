@@ -1,9 +1,6 @@
 import React from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-// import AllCourses from "@/app/(tabs)/Courses";
-import Dashboard from "@/app/(tabs)/Home";
-import MyCourses from "@/app/(tabs)/Courses";
 import { useRouter } from "expo-router";
 
 
@@ -16,7 +13,8 @@ const BottomMenu = () => {
         <Text style={styles.label}>Home</Text>
       </TouchableOpacity>
 
-      <TouchableOpacity style={styles.item}>
+     <TouchableOpacity style={styles.item}>
+
         <Ionicons name="grid-outline" size={22} color="#333" />
         <Text style={styles.label}>Categories</Text>
       </TouchableOpacity>
@@ -31,7 +29,8 @@ const BottomMenu = () => {
         <Text style={styles.label}>Communities</Text>
       </TouchableOpacity>
 
-      <TouchableOpacity style={styles.item}>
+      <TouchableOpacity style={styles.item} onPress={() => router.push("/(tabs)/ProfileSection")}
+>
         <Ionicons name="person-outline" size={22} color="#333" />
         <Text style={styles.label}>Profile</Text>
       </TouchableOpacity>
