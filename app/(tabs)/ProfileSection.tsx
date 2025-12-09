@@ -18,12 +18,7 @@ const Profile = () => {
   return (
     <View style={styles.container}>
       <ScrollView style={styles.body}>
-        {/* ---- TOP SECTION ---- */}
         <View style={styles.topSection}>
-          {/* <Image
-            // source={require("../../assets/images/profile.png")}
-            style={styles.avatar}
-          /> */}
           <Text style={styles.name}>Tisha Maharjan</Text>
           <Text style={styles.email}>tisha@example.com</Text>
 
@@ -32,7 +27,6 @@ const Profile = () => {
           </TouchableOpacity>
         </View>
 
-        {/* ---- STATS ---- */}
         <View style={styles.statsContainer}>
           <View style={styles.statBox}>
             <Text style={styles.statNumber}>12</Text>
@@ -48,7 +42,6 @@ const Profile = () => {
           </View>
         </View>
 
-        {/* ---- SETTINGS ---- */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Settings</Text>
 
@@ -70,7 +63,6 @@ const Profile = () => {
           {showTicketForm && <RaiseTicketForm/>}
         </View>
 
-        {/* ---- LOGOUT ---- */}
         <TouchableOpacity style={styles.logoutBtn}>
           <Text style={styles.logoutText}>Logout</Text>
         </TouchableOpacity>

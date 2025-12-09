@@ -1,5 +1,6 @@
 import HeadingMenu from "@/components/Header";
 import BottomMenu from "@/components/menu";
+import { router } from "expo-router";
 import React from "react";
 import {
   View,
@@ -45,7 +46,15 @@ const Dashboard = () => {
           <View key={c.id} style={styles.courses}>
             <Image source={c.img} style={styles.images} />
             <Text style={styles.courseTitle}>{c.title}</Text>
-            <TouchableOpacity style={styles.startBtn}>
+            <TouchableOpacity style={styles.startBtn} onPress={() =>
+  router.push({
+    pathname: "/AddCourse",
+    params: {
+      id: c.id,
+    },
+  })
+}
+>
               <Text style={styles.startText}>Start Learning</Text>
             </TouchableOpacity>
           </View>

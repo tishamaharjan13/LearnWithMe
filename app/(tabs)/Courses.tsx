@@ -38,8 +38,6 @@ const MyCourses = () => {
 
       <ScrollView style={styles.body}>
         <Text style={styles.title}>My Courses</Text>
-
-        {/* ---- TABS ---- */}
         <View style={styles.tabs}>
           {["Ongoing", "Completed", "Saved"].map((tab) => (
             <TouchableOpacity
@@ -61,11 +59,8 @@ const MyCourses = () => {
             </TouchableOpacity>
           ))}
         </View>
-
-        {/* ---- MESSAGE ---- */}
         <Text style={styles.message}>Keep Learning! You're doing great 👏</Text>
 
-        {/* ---- ONGOING COURSES ---- */}
         {ongoing.map((c) => (
           <View key={c.id} style={styles.card}>
             <View style={styles.cardTop}>
@@ -79,7 +74,6 @@ const MyCourses = () => {
             <Text style={styles.subtitle}>{c.subtitle}</Text>
             <Text style={styles.time}>{c.time}</Text>
 
-            {/* Progress bar */}
             <View style={styles.progressBackground}>
               <View
                 style={[
